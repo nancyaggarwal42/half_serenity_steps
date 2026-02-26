@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <h2>Welcome!</h2>
+        </div>
+        <div class="right">
+            <div class="head">
+                <h2>Register Now</h2>
+                <a href="/signin">Sign In</a>
+            </div>
+            <form class="my-form" action="/login" method="POST" autocomplete="off">
+                <label for="">Name:</label> <input type="text" name="name" placeholder="Enter your name"> <br>
+                <label for="">Age:</label> <input type="text" name="age" placeholder="Enter your age"> <br>
+                <label for="">Email:</label> <input type="email" name="email" placeholder="Enter your email"> <br>
+                <label for="">Create Password:</label> <input type="password" name="password" placeholder="Create password"> <br>
+                <label class="gender">Gender:</label>
+                <div class="options">
+                    <div class="option">
+                     <label for="">Male</label><input type="radio" id="Male" name="gender" value="male">
+                    </div>
+                    <div class="option">
+                    <label for="">Female</label><input type="radio" id="female" name="gender" value="female">
+                    </div>
+                    <div class="option">
+                    <label for="">Other</label><input type="radio" id="other" name="gender" value="other">
+                    </div>
+                </div>
+                <input class="submit" name="submit" type="submit" value="Submit">
+            </form>
+        </div>
+    </div>
+</body>
+</html>

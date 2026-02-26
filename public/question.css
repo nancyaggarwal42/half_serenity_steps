@@ -1,0 +1,213 @@
+body{
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    overflow-y: auto;
+    align-items: center;
+    justify-content: center;
+    background-color: #050c5d;
+}
+.cont{
+    display: flex;
+    height: 45vh;
+    width: 70%;
+    background-color: #041175;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+h2{
+    font-size: 58px;
+    color: hsl(190, 43%, 36%);
+}
+h2 span{
+    text-decoration: underline;
+}
+.btns{
+    display: flex;
+    gap: 10px;
+}
+.btns button{
+    font-size: 35px;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #02082d, #050c5d);
+    color: wheat;
+}
+#know{
+    margin-bottom: 1%;
+    width: 100%;
+    /* background-color: black; */
+    height: 100%;
+    color: white;
+}
+.quote-box{
+    position: relative;
+    width: 100%;
+    /* background-color: saddlebrown; */
+    height: 170px;   /* adjust if needed */
+    animation: float 3s ease-in-out infinite;
+}
+@keyframes float{
+    0%{
+        transform: translateY(0px) rotate(-1deg);
+    }
+    50%{
+        transform: translateY(-10px) rotate(1deg);
+    }
+    100%{
+        transform: translateY(0px) rotate(-1deg);
+    }
+}
+.quote-text{
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 30px;
+}
+
+.quote-author{
+    position: absolute;
+    font-size: 22px;
+    top: 90px;
+    left: 57%;
+}
+
+.statement h4{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+}
+.radio-form{
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+    /* background-color: wheat; */
+}
+.radio-card{
+    display: flex;
+    align-items: center;
+    /* gap: 15px; */
+    justify-content: space-between;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-size: 28px;
+}
+
+.radio-card input{
+    display: none;
+}
+.desc{
+    text-decoration: underline;
+}
+.custom-radio{
+    width: 18px;
+    height: 18px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+}
+
+.radio-card input:checked + .custom-radio{
+    background: #fff;
+}
+.submit{
+    font-size: 40px;
+    color: wheat;
+    cursor: pointer;
+    background: linear-gradient(135deg, #02082d, #050c5d);
+    /* width: 20%; */
+}
+#Unknow{
+    width: 85%;
+    max-width: 900px;
+    background-color: #050c5d;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+    color: white;
+    margin: 40px auto;   /* centers + gives space */
+}
+
+/* Survey heading override */
+#Unknow h2{
+    text-align: center;
+    font-size: 48px;
+    color: #f4ebeb;
+}
+
+/* ================= EMAIL FIELD ================= */
+
+#Unknow input[type="email"]{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+/* ================= QUESTIONS ================= */
+
+#Unknow p{
+    font-weight: 500;
+    margin-top: 25px;
+    color: #eee6e6;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+/* ================= DROPDOWNS ================= */
+
+#Unknow select{
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-top: 8px;
+    font-size: 18px;
+    background-color: rgb(110, 107, 107);
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    color: black;
+}
+
+#Unknow select:hover{
+    border-color: #7c9cff;
+}
+
+#Unknow select:focus{
+    border-color: #7c9cff;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(124,156,255,0.4);
+}
+
+/* ================= SUBMIT BUTTON ================= */
+
+#Unknow button,
+#Unknow input[type="submit"]{
+    width: 100%;
+    margin-top: 35px;
+    padding: 15px;
+    background: linear-gradient(135deg, #6c90fd, #b28bf6);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#Unknow button:hover,
+#Unknow input[type="submit"]:hover{
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
+/* , */

@@ -1,0 +1,44 @@
+/* .carousel::-webkit-scrollbar{
+    display: none;
+}
+.group{
+    animation: spin 5s infinite linear;
+}
+@keyframes spin {
+    from{
+        translate: 0;
+    }
+    to{
+        translate: -100%;
+    }
+} */
+ h2{
+     font-family: "Saira", sans-serif;
+ }
+ h5{
+    font-family: "Montserrat", sans-serif;
+ }
+ p{
+    font-family: "Inconsolata", monospace;
+ }
+.head::selection{
+    background-color: #111827;
+    color: #decfc4;
+}
+.title::selection{
+    background-color: #111827;
+    color: #decfc4;
+}
+.know::selection{
+    background-color: #161f32;
+    color: rgb(226, 112, 112);
+}
+.para::selection{
+    background-color: #2e3f64;
+    color: whitesmoke;
+    background-color: #151e31;
+
+}
+body{
+    overflow-x: hidden;
+}

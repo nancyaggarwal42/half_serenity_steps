@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="question.css">
+    <style>
+        .hidden{
+            display: none;
+        }
+    </style>
+</head>
+<script>
+    function showKnow() {
+        document.getElementById('know').style.display = 'block'
+        document.getElementById('Unknow').style.display = 'none'
+        document.getElementById('content').style.display = 'none'
+    }
+    function showUnKnow() {
+        document.getElementById('know').style.display = 'none'
+        document.getElementById('Unknow').style.display = 'block'
+        document.getElementById('content').style.display = 'none'
+    }
+</script>
+<body>
+    <div class="cont" id="content">
+        <h2>You are just <span>Two</span> Steps away</h2>
+    <div class="btns">
+        <button onclick="showKnow()">Already Know Your Addiction</button>
+        <button onclick="showUnKnow()">Don't Know</button>
+    </div>
+    </div>
+     <div id="know" class="hidden">
+        <div class="statement">
+            <div class="quote-box">
+                <p class="quote-text">“Calling addiction a disease hides its social causes.”</p>
+                <span class="quote-author">~Theodore Dalrymple</span>
+            </div>
+            <h4>Select All that applies</h4>
+            <form action="/addiction" method="post">
+                <div class="radio-form">
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="Internet">
+                    <span class="custom-radio"></span>
+                    <span>Internet Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="gaming">
+                    <span class="custom-radio"></span>
+                    <span>Gaming Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="gambling">
+                    <span class="custom-radio"></span>
+                    <span>Gambling Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="shopping">
+                    <span class="custom-radio"></span>
+                    <span>Shopping Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="food">
+                    <span class="custom-radio"></span>
+                    <span>                                                                                                                   Food Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="excercise">
+                    <span class="custom-radio"></span>
+                    <span>Excercise Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="work">
+                    <span class="custom-radio"></span>
+                    <span>Work Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <label class="radio-card">
+                    <input type="checkbox" name="addiction[]" value="pornography">
+                    <span class="custom-radio"></span>
+                    <span>Pornography Addiction</span>
+                    <span class="desc">Description</span>
+                </label>
+                <input class="submit" name="submit" type="submit" value="Submit">
+            </div>
+            </form>
+        </div>
+    </div>
+    <div id="Unknow" class="hidden">
+        <h2>Survey Form</h2>
+        <form id="surveyForm" action="/survey" method="post">
+            <p>1. How often do you continue doing an activity even when you planned to stop?</p>
+            <select name="1">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>2. How often do you lose track of time while doing something you enjoy?</p>
+            <select name="2">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>3. How often do you feel restless or irritated when you cannot do a certain activity?</p>
+            <select name="3">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>4. How often do you use certain activities to escape stress or negative emotions?</p>
+            <select name="4">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <!-- Internet addiction indicators -->
+            <p>5. How often do you check your phone or online platforms without a clear reason</p>
+            <select name="5">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>6. How often do you stay online longer than intended</p>
+            <select name="6">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>7. How often does online usage affect your sleep schedule</p>
+            <select name="7">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <!-- Gambling addiction indicators -->
+            <p>8. How often do you take financial risks hoping for quick rewards.</p>
+            <select name="8">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>9. How often do you feel excitement from uncertain outcomes involving money or rewards?</p>
+            <select name="9">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>10. How often do you try to recover losses by repeating the same activity?</p>
+            <select name="10">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <!-- Shopping addiction indicators -->
+            <p>11. How often do you buy things you don't actually need?</p>
+            <select name="11">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>12. How often do you feel temporary happiness after purchasing something?</p>
+            <select name="12">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>13. How often do you regret purchases but still repeat similar spending?</p>
+            <select name="13">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <!-- Food addiction indicators -->
+            <p>14. How often do you eat even when you are not physically hungry?</p>
+            <select name="14">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>15. How often do you crave specific foods strongly and repeatedly?</p>
+            <select name="15">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>16. How often do you feel guilt after overeating?</p>
+            <select name="16">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <!-- Exercise addiction indicators -->
+            <p>17. How often do you feel anxious or uncomfortable if you miss a workout?</p>
+            <select name="17">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>18. How often do you exercise despite pain, illness, or injury?</p>
+            <select name="18">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <!-- Work addiction indicators -->
+            <p>19. How often do you continue working even during personal or family time?</p>
+            <select name="19">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <p>20. How often do you feel guilty when resting or not being productive?</p>
+            <select name="2">
+                <option>Never</option>
+                <option>Rarely</option>
+                <option>Sometimes</option>
+                <option>Often</option>
+                <option>Always</option>
+            </select>
+            <input class="submit" name="submit" type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>

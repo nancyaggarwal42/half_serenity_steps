@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Top right profile icon -->
+    <div class="profile-btn" onclick="toggleProfile()">👤</div>
+
+    <!-- Quote section -->
+    <div class="quote-section">
+        <h2>Today's Motivational Quote</h2>
+        <p class="quote">"{{quote}}"</p>
+    </div>
+
+    <!-- Day section -->
+    <div class="day-section">
+        <h3>Day {{day}}</h3>
+
+        <div class="days">
+            <% for(let i=1;i<=4;i++){ %>
+                <div class="day-card">
+                    <div class="check"></div>
+                </div>
+            <% } %>
+        </div>
+    </div>
+
+    <!-- Rewards -->
+    <div class="reward-section">
+        <h3>Rewards</h3>
+        <div class="rewards">
+            <div class="reward-card"></div>
+            <div class="reward-card"></div>
+            <div class="reward-card"></div>
+        </div>
+    </div>
+
+    <!-- Profile popup -->
+    <div class="profile-card" id="profileCard">
+        <p><strong>Name:</strong> <%= user.name %></p>
+        <p><strong>Age:</strong> <%= user.age %></p>
+        <!-- <p><strong></strong></p> -->
+        <form action="/logout" method="post">
+            <button class="logout">Logout</button>
+        </form>
+    </div>
+
+</div>
+
+<script>
+function toggleProfile(){
+    const card = document.getElementById('profileCard')
+    card.style.display = card.style.display === 'block' ? 'none' : 'block'
+}
+</script>
+
+</body>
+</html>

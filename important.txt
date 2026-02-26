@@ -1,0 +1,8 @@
+nancyaggarwal149_db_user
+h1tlTP49qDqaYoTa
+
+
+mongodb+srv://nancyaggarwal149_db_user:h1tlTP49qDqaYoTa@cluster0.ghi86h5.mongodb.net/
+
+
+db_final_26/2/2026 = mongodb+srv://nancyaggarwal149_db_user:pnrzI1QoB2icRhVX@cluster0.h6gebgh.mongodb.net/
