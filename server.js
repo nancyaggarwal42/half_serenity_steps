@@ -7,7 +7,9 @@ import { saveAddiction } from "./controllers/addiction.js";
 import session from "express-session";
 import { surveyForm } from "./controllers/surveyForm.js";
 import { dashboardPage } from "./controllers/dashboard.js";
+import dotenv from "dotenv";
 
+dotenv.config();
 
 const app = express();
 app.use(express.urlencoded({ extended: true }));
@@ -27,7 +29,7 @@ app.set('view engine', 'ejs')
 // tell express where views folder is
 app.set('views', path.join(path.resolve(), "views"))
 mongoose.connect(
-    "mongodb+srv://nancyaggarwal149_db_user:pnrzI1QoB2icRhVX@cluster0.h6gebgh.mongodb.net/",
+    "process.env.MONGO_URI",
     { dbName: "Serenity_Steps_Registration" },
   )
   .then(() => console.log("Mongo db connected"))
@@ -63,3 +65,4 @@ app.post('/survey', surveyForm)
 
 // thing is dono ko ek he post pe naa laake jo comment kia h wo krunga for now name= Nancy Aggarwal email= nancyaggarwal850@gmail.com password= #Agg.2006
 app.listen(port, () => console.log(`Server is running on port: ${port}`));
+
